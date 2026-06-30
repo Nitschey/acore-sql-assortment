@@ -1,6 +1,6 @@
 -- Skin of Shadow
-UPDATE item_template
-SET bonding = 0
+UPDATE `item_template`
+SET `bonding` = 0
 WHERE entry = 12753;
 
 -- Frayed Abomination Stitching
