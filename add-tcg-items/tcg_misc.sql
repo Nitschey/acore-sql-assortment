@@ -27,10 +27,10 @@ DELETE FROM `creature_loot_template` WHERE (`Entry` = NPCID) AND (`Item` IN (467
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
 (NPCID, 46779, 0, 5, 0, 1, 0, 100, 150, 'TCG - Path of Cenarius');
 
--- Path of Illidan (Consumable): NPC [X%]
-DELETE FROM `creature_loot_template` WHERE (`Entry` = NPCID) AND (`Item` IN (38233));
+-- Path of Illidan (Consumable): Illidan Stormrage [100%]
+DELETE FROM `creature_loot_template` WHERE (`Entry` = 22917) AND (`Item` IN (38233));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(NPCID, 38233, 0, 5, 0, 1, 0, 100, 150, 'TCG - Path of Illidan');
+(22917, 38233, 0, 100, 0, 1, 0, 100, 150, 'TCG - Path of Illidan');
 
 -- Sandbox Tiger (Consumable): NPC [X%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` = NPCID) AND (`Item` IN (45047));
