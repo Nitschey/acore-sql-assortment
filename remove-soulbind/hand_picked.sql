@@ -20,7 +20,10 @@ WHERE `entry` = 12938;
 -- --- --
 -- TBC --
 -- --- --
+-- will add here when I notice some once I progressed this far
+
 
 -- ----- --
 -- WOTLK --
 -- ----- --
+-- will add here when I notice some once I progressed this far

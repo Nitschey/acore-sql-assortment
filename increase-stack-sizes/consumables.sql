@@ -1,3 +1,4 @@
+-- CAREFUL! If you run this multiple times, stack sizes for 2-9 items will become 25
 -- Set consumables stack size to 50
 -- where original stack size was 20
 UPDATE `item_template`
