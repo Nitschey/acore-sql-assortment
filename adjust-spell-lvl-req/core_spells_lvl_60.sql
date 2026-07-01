@@ -1,20 +1,20 @@
 -- ------- --
 --  DRUID  --
 -- ------- --
--- Lacerate (66)
+-- Maim (62)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
-WHERE `SpellId` = 33745;
+WHERE `SpellId` = 22570;
 
 -- Lifebloom (64)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 33763;
 
--- Maim (62)
+-- Lacerate (66)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
-WHERE `SpellId` = 22570;
+WHERE `SpellId` = 33745;
 
 -- ------- --
 --  HUNTER --
@@ -27,6 +27,11 @@ WHERE `SpellId` = 34026;
 -- ------- --
 --   MAGE  --
 -- ------- --
+-- Molten Armor (62)
+UPDATE `trainer_spell`
+SET `ReqLevel` = 60
+WHERE `SpellId` = 30482;
+
 -- Arcane Blast (64)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
@@ -37,14 +42,14 @@ UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 30455;
 
--- Molten Armor (62)
-UPDATE `trainer_spell`
-SET `ReqLevel` = 60
-WHERE `SpellId` = 30482;
-
 -- ------- --
 -- PALADIN --
 -- ------- --
+-- Crusader Aura (62)
+UPDATE `trainer_spell`
+SET `ReqLevel` = 60
+WHERE `SpellId` = 32223;
+
 -- Seal of Vengeance (64)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
@@ -55,29 +60,19 @@ UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 53736;
 
--- Divine Plea (71)
-UPDATE `trainer_spell`
-SET `ReqLevel` = 60
-WHERE `SpellId` = 54428;
-
 -- Avenging Wrath (70)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 31884;
 
--- Crusader Aura (62)
+-- Divine Plea (71)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
-WHERE `SpellId` = 32223;
+WHERE `SpellId` = 54428;
 
 -- ------- --
 --  PRIEST --
 -- ------- --
--- Shadowfiend (66)
-UPDATE `trainer_spell`
-SET `ReqLevel` = 60
-WHERE `SpellId` = 34433;
-
 -- Shadow Word: Death (62)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
@@ -87,6 +82,11 @@ WHERE `SpellId` = 32379;
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 32546;
+
+-- Shadowfiend (66)
+UPDATE `trainer_spell`
+SET `ReqLevel` = 60
+WHERE `SpellId` = 34433;
 
 -- ------- --
 --  ROGUE  --
@@ -112,15 +112,15 @@ UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 28176;
 
--- Ritual of Souls (68)
-UPDATE `trainer_spell`
-SET `ReqLevel` = 60
-WHERE `SpellId` = 29893;
-
 -- Incinerate (64)
 UPDATE `trainer_spell`
 SET `ReqLevel` = 60
 WHERE `SpellId` = 29722;
+
+-- Ritual of Souls (68)
+UPDATE `trainer_spell`
+SET `ReqLevel` = 60
+WHERE `SpellId` = 29893;
 
 -- ------- --
 -- WARRIOR --
