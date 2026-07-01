@@ -26,9 +26,9 @@ more details on each folder & script below
 
 #### increase-gathering-drops
 - increased drop rates for herbs, ores & leather (and some associated loot from each) for a self-found environment
-- for fishing, I might look at the pearl drop rates from clams (though I kinda like the rarity here)
-- for herbs & ores, roughly a 50% increase across the board (some differences for modes & crystallized elements, etc.)
+- for herbs & ores, roughly a 50% increase across the board (some differences for motes & crystallized elements, etc.)
 - for skinning mostly a 50% increase, with some nuance for specific skinning targets (details in the file)
+- for fishing, I might look at the pearl drop rates from clams (though I kinda like the rarity here)
 
 #### increase-stack-sizes
 - different increases to the stack size of stacking items across different categories
