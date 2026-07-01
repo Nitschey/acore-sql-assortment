@@ -1,3 +1,7 @@
+-- ------- --
+-- CLASSIC --
+-- ------- --
+
 -- Dark Iron Residue 100 -> 1000
 UPDATE `item_template`
 SET `stackable` = 1000
@@ -67,3 +71,11 @@ WHERE entry = 12841;
 UPDATE `item_template`
 SET `stackable` = 1000
 WHERE entry = 12843;
+
+-- --- --
+-- TBC --
+-- --- --
+
+-- ----- --
+-- WOTLK --
+-- ----- --
