@@ -4,7 +4,7 @@
 
 -- ------- --
 -- CLASSIC --
--------------
+-- ------- --
 
 -- COPPER VEINS --
 DELETE FROM `gameobject_loot_template` WHERE (`Entry` = 1502) AND (`Item` IN (2770));
