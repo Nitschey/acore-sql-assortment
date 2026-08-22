@@ -106,13 +106,13 @@ INSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, 
 -- HAKKARI THORIUM VEIN --
 DELETE FROM `gameobject_loot_template` WHERE (`Entry` = 17241) AND (`Item` IN (10620, 18335));
 INSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(17241, 10620, 0, 100, 0, 1, 0, 1, 6, 'Hakkari Thorium Vein - Thorium Ore');
+(17241, 10620, 0, 100, 0, 1, 0, 1, 6, 'Hakkari Thorium Vein - Thorium Ore'),
 (17241, 18335, 0, 4, 0, 1, 1, 1, 1, 'Hakkari Thorium Vein - Pristine Black Diamond');
 
 -- --- --
 -- TBC --
 -- --- --
-
++
 -- KHORIUM VEIN --
 DELETE FROM `gameobject_loot_template` WHERE (`Entry` = 18363) AND (`Item` IN (23426, 23427));
 INSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
