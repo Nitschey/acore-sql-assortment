@@ -72,6 +72,12 @@ UPDATE `item_template`
 SET `stackable` = 1000
 WHERE entry = 12843;
 
+-- Blood Shard 10 -> 100
+UPDATE `item_template`
+SET `stackable` = 100
+WHERE entry = 5075;
+
+
 -- --- --
 -- TBC --
 -- --- --
