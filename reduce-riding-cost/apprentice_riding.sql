@@ -4,5 +4,5 @@
 USE acore_world;
 
 UPDATE `trainer_spell` SET
-`MoneyCost` = 30000
+`MoneyCost` = 300000
 WHERE `SpellID` = 33388;
