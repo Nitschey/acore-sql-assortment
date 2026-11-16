@@ -26,7 +26,7 @@ INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALU
 INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 8, 47, 0, 10);
 
 -- Scarlet Monastery --
-INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 9, 1004, 0, 10);
+INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 9, 189, 0, 10);
 
 -- Razorfen Downs --
 INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 10, 129, 0, 10);
@@ -50,7 +50,7 @@ INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALU
 INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 17, 429, 0, 10);
 
 -- Scholomance --
-INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 18, 1007, 0, 10);
+INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 18, 289, 0, 10);
 
 -- Stratholme --
 INSERT INTO `mapdifficulty_dbc` (`ID`, `MapID`, `Difficulty`, `MaxPlayers`) VALUES (@MaxID + 19, 329, 0, 10);
