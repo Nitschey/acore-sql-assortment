@@ -112,7 +112,7 @@ INSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, 
 -- --- --
 -- TBC --
 -- --- --
-+
+
 -- KHORIUM VEIN --
 DELETE FROM `gameobject_loot_template` WHERE (`Entry` = 18363) AND (`Item` IN (23426, 23427));
 INSERT INTO `gameobject_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
