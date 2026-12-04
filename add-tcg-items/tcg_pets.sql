@@ -20,28 +20,22 @@ INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `Q
 -- Hippogryph Hatchling (Pet): Various Hippgryphs [0.2%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` IN (5300, 6375, 9527, 23772)) AND (`Item` IN (23713));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(5300, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(6375, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(9527, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
+(5300, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling'),
+(6375, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling'),
+(9527, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling'),
 (23772, 23713, 0, 0.2, 0, 1, 0, 1, 1, 'TCG - Hippogryph Hatchling');
 
--- Landro's Pet Box (Pet): NPC [X%]
-DELETE FROM `creature_loot_template` WHERE (`Entry` = NPCID) AND (`Item` IN (50301));
+-- Landro's Pet Box (Pet): The Curator [50%]
+DELETE FROM `creature_loot_template` WHERE (`Entry` = 15691) AND (`Item` IN (50301));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(NPCID, 50301, 0, 5, 0, 1, 0, 1, 1, 'TCG - Landro''s Pet Box');
+(15691, 50301, 0, 50, 0, 1, 0, 1, 1, 'TCG - Landro''s Pet Box');
 
 -- Rocket Chicken (Pet): Goblin Town Bruisers [1%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` in (3502, 4624, 9460, 11190)) AND (`Item` IN (34492));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(3502, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(4624, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(9460, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
+(3502, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken'),
+(4624, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken'),
+(9460, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken'),
 (11190, 34492, 0, 1, 0, 1, 0, 1, 1, 'TCG - Rocket Chicken');
 
 -- Soul Trader (Pet): Nexus-Prince Shaffar (normal) [8%]
@@ -64,7 +58,13 @@ DELETE FROM `creature_loot_template` WHERE (`Entry` = 15990) AND (`Item` IN (493
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
 (15990, 49343, 0, 9, 0, 1, 0, 1, 1, 'TCG - Spectral Tiger Cub');
 
--- Tuskarr Kite (Pet): NPC [X%]
-DELETE FROM `creature_loot_template` WHERE (`Entry` = NPCID) AND (`Item` IN (49287));
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(NPCID, 49287, 0, 5, 0, 1, 0, 1, 1, 'TCG - Tuskarr Kite');
+-- Tuskarr Kite (Pet): Tanaika (Kalu'ak) [vendor]
+DELETE FROM `npc_vendor` WHERE (`entry` = 31916) AND (`item` IN (49287));
+INSERT INTO `npc_vendor` (`entry`, `slot`, `item`, `maxcount`, `incrtime`, `ExtendedCost`) VALUES
+(31916, 0, 49287, 0, 0, 0);
+
+-- Tuskarr Kite (Pet): Sairuk (Kalu'ak) [vendor]
+DELETE FROM `npc_vendor` WHERE (`entry` = 31916) AND (`item` IN (32763));
+INSERT INTO `npc_vendor` (`entry`, `slot`, `item`, `maxcount`, `incrtime`, `ExtendedCost`) VALUES
+(31916, 0, 32763, 0, 0, 0);
+

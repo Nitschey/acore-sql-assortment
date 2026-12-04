@@ -32,15 +32,15 @@ DELETE FROM `creature_loot_template` WHERE (`Entry` = 22917) AND (`Item` IN (382
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
 (22917, 38233, 0, 100, 0, 1, 0, 100, 150, 'TCG - Path of Illidan');
 
--- Sandbox Tiger (Consumable): Kel'Thuzad (WotLK) ([40%]
-DELETE FROM `creature_loot_template` WHERE (`Entry` = 15990) AND (`Item` IN (45047));
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(15990, 45047, 0, 40, 0, 1, 0, 50, 100, 'TCG - Sandbox Tiger');
-
 -- Sandbox Tiger (Consumable): Kel'Thuzad (Classic, individual progression) [40%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` = 351019) AND (`Item` IN (45047));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
 (351019, 45047, 0, 40, 0, 1, 0, 50, 100, 'TCG - Sandbox Tiger');
+
+-- Sandbox Tiger (Consumable): Kel'Thuzad (WotLK) ([40%]
+DELETE FROM `creature_loot_template` WHERE (`Entry` = 15990) AND (`Item` IN (45047));
+INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
+(15990, 45047, 0, 40, 0, 1, 0, 50, 100, 'TCG - Sandbox Tiger');
 
 -- Papa Hummel's Old-Fashioned Pet Biscuit (Consumable): Quartermaster Zigris [28%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` = 9736) AND (`Item` IN (35223));

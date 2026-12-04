@@ -25,12 +25,9 @@ INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `Q
 -- Tabard of Nature (Tabard): Nightmare Dragons [2%]
 DELETE FROM `creature_loot_template` WHERE (`Entry` IN (14887, 14888, 14889, 14890)) AND (`Item` IN (38309));
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(14887, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(14888, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
-(14889, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature');
-INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`, `Comment`) VALUES
+(14887, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature'),
+(14888, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature'),
+(14889, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature'),
 (14890, 38309, 0, 2, 0, 1, 0, 1, 1, 'TCG - Tabard of Nature');
 
 
