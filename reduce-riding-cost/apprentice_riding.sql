@@ -1,5 +1,5 @@
--- Reduces Apprentice Riding cost to 40g baseline (from 80g)
--- Intended to be used in a self-found/solo environment & with Individual Progression
+-- reduces Apprentice Riding cost to 40g baseline (from 80g)
+-- intended to be used in a self-found/solo environment & with individual progression
 
 USE acore_world;
 

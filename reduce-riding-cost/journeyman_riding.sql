@@ -1,5 +1,5 @@
--- Reduces Journeyman Riding cost to 200g baseline (from 1000g)
--- Intended to be used in a self-found/solo environment & with Individual Progression
+-- reduces Journeyman Riding cost to 200g baseline (from 1000g)
+-- intended to be used in a self-found/solo environment & with individual progression
 
 USE acore_world;
 
