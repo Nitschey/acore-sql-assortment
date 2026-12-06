@@ -1,9 +1,12 @@
 # overview
-a bunch of different sql-only database changes for increased convience, quality of life or to make playing in a self-found environment more enjoyable (to me)  
+a bunch of different sql-only database changes for increased convience, quality of life or to make playing in a (semi-)self-found or randombot environment more enjoyable (to me)  
 also a few queries to add a bunch of normally unobtainable items (like tcg stuff)  
+this was designed for and tested on the playerbots fork of acore with [mod-individual-progression](https://github.com/ZhengPeiRu21/mod-individual-progression)  
 more details on each folder & query below
 
 ## add-tcg-items
+- `base` if you do not use [mod-individual-progression](https://github.com/ZhengPeiRu21/mod-individual-progression)
+- `individual-progression` if you do
 - adds all the tcg items that existed in wotlk to different locations as drops
 - majority drop from different dungeon/raid bosses that somewhat fit with the item
 - split up into types of tcg items
@@ -29,6 +32,7 @@ more details on each folder & query below
 - for herbs & ores, roughly a 50% increase across the board (some differences for motes & crystallized elements, etc.)
 - for skinning mostly a 50% increase, with some nuance for specific skinning targets (details in the file)
 - for fishing, I might look at the pearl drop rates from clams (though I kinda like the rarity here)
+- dont't run `leather.sql` in multiple times as it will keep increasing the values until they are all at the maximum (8)
 
 ## increase-instance-max-players
 - increased the maximum player count in all classic dungeons to 10
@@ -55,4 +59,5 @@ more details on each folder & query below
 
 ## installation
 - just run the files into your database
-- other than two of the stack size increases, running them in multiple times won't make a difference
+- if you wanna use `add-tcg-items`, pick the subfolder based on whether you use [mod-individual-progression](https://github.com/ZhengPeiRu21/mod-individual-progression) or not
+- other than two of the stack size increases & leather increases, running them in multiple times shouldn't make a difference
