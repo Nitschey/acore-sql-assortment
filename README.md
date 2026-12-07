@@ -18,7 +18,7 @@ more details on each folder & query below
 - if you find more that normally never end up in players' bags, feel free to reach out, I'd love to know!
 
 ## adjust-spell-lvl-req
-- designed for individual-progression to make playing classes at level 60 more fun and dynamic
+- designed for individual progression to make playing classes at level 60 more fun and dynamic
 - allows learning of a few (mostly utility/cd) spells at level 60 that each class would only get later
 - also a file to make dk more playable at level 60, a bunch of spells can now already be learned at 60
 - might not be super balanced (but nothing egregious to my knowledge), since some damage-dealing spells don't quite fit with the intended level 60 scaling
@@ -58,6 +58,6 @@ more details on each folder & query below
 - allows any of your characters to collect the reagents to use for any of your crafters
 
 ## installation
-- just run the files into your database
+- just run the desired files into your world database
 - if you wanna use `add-tcg-items`, pick the subfolder based on whether you use [mod-individual-progression](https://github.com/ZhengPeiRu21/mod-individual-progression) or not
 - other than two of the stack size increases & leather increases, running them in multiple times shouldn't make a difference
