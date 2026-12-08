@@ -24,8 +24,8 @@ more details on each folder & query below
 - might not be super balanced (but nothing egregious to my knowledge), since some damage-dealing spells don't quite fit with the intended level 60 scaling
 
 ## decrease-cost-dual-spec
-- makes dual-spec cost 10 gold by default
-- you can of course change the cost in the query (details in the file comments)
+- makes dual-spec cost 10g or 100g
+- you can of course change the cost in the query to suit your needs (details in the file comments)
 
 ## increase-gathering-drops
 - increased drop rates for herbs, ores & leather (and some associated loot from each) for a self-found environment
@@ -44,6 +44,7 @@ more details on each folder & query below
 - `hand_picked.sql` increases stack sizes for a few items that aren't covered in the other queries (check file for details)
 - `junk.sql` multiplies the stack sizes for all junk items by 5 - unless they already stack to 100 or above, then they get to stack to 200
 - `reagents.sql` increases stack sizes for some class spell reagents that are commonly carried in bags at all times
+- `soulshard.sql` makes warlocks' soul shards stack to 32
 - `trade_goods.sql` makes all trade goods stack to 200, unless they already stacked higher anyway
 - don't run `consumables.sql` & `junk.sql` multiple times, they'll keep increasing stack sizes each time (up to a limit)
 
